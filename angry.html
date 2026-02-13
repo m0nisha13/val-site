@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Try Again😠</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio autoplay loop>
+  <source src="shout.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card" onclick="goBack()" style="cursor:pointer;">
+  <h2>Wrong Date! How dare you mf</h2>
+<img src="M.jpeg" alt="Angry" style="width:200px; border-radius:20px; margin:20px 0;">
+  <p>Try again 💢 (Click me)</p>
+</div>
+
+<script>
+  const audio = document.querySelector("audio");
+  audio.volume = 0.15;
+
+  function goBack() {
+    window.location.href = "index.html";
+  }
+</script>
+
+</body>
+</html>
